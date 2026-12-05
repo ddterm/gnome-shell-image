@@ -7,7 +7,7 @@ ARG GNOME_SHELL_VERSION=49.10-1.fc43
 ARG MUTTER_VERSION=49.8-1.fc43
 
 # renovate: datasource=rpm depName=gjs packageName=gjs
-ARG GJS_VERSION=1.86.0-2.fc43
+ARG GJS_VERSION=1.86.0-3.fc43
 
 # renovate: datasource=rpm depName=vte packageName=vte291
 ARG VTE_VERSION=0.82.4-1.fc43
