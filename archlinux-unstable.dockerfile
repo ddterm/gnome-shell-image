@@ -1,16 +1,16 @@
 FROM ghcr.io/archlinux/archlinux:base
 
 # renovate: datasource=custom.archlinux depName=gnome-shell packageName=gnome-shell
-ARG GNOME_SHELL_VERSION=1:51.1-1
+ARG GNOME_SHELL_VERSION=1:51.2-1
 
 # renovate: datasource=custom.archlinux depName=mutter packageName=mutter
-ARG MUTTER_VERSION=51.1-1
+ARG MUTTER_VERSION=51.2-1
 
 # renovate: datasource=custom.archlinux depName=gjs packageName=gjs
-ARG GJS_VERSION=2:1.90.1-1
+ARG GJS_VERSION=2:1.90.2-1
 
 # renovate: datasource=custom.archlinux depName=vte packageName=vte3
-ARG VTE_VERSION=0.84.2-1
+ARG VTE_VERSION=0.84.3-1
 
 RUN sed -i -E 's/^#(\[.*-testing\])$/\1/g' /etc/pacman.conf && \
     sed -i -E 's/^#(Include = .*)$/\1/g' /etc/pacman.conf && \
