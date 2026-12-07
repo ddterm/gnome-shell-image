@@ -78,6 +78,8 @@ jobs:
             cache: false
           - image: alpine-3.23
             cache: false
+          - image: alpine-3.24
+            cache: true
 
     steps:
       - uses: amezin/container-registry-prune-action@697e80a6418e54049b53a164a8956eda547294ac # v0.4.6

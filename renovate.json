@@ -176,10 +176,10 @@
         "apk"
       ],
       "matchFileNames": [
-        "alpine-3.24.dockerfile"
+        "alpine-3.25.dockerfile"
       ],
       "registryUrls": [
-        "https://dl-cdn.alpinelinux.org/alpine?branch=v3.24&components=community&arch=x86_64"
+        "https://dl-cdn.alpinelinux.org/alpine?branch=v3.25&components=community&arch=x86_64"
       ]
     },
     {
