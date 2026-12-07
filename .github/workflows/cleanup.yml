@@ -64,6 +64,8 @@ jobs:
             cache: false
           - image: fedora-42
             cache: false
+          - image: fedora-43
+            cache: true
           - image: opensuse-leap-15.6
             cache: false
           - image: alpine-3.20

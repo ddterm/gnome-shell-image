@@ -94,18 +94,6 @@
         "rpm"
       ],
       "matchFileNames": [
-        "fedora-43.dockerfile"
-      ],
-      "registryUrls": [
-        "https://dl.fedoraproject.org/pub/fedora/linux/releases/43/Everything/x86_64/os/repodata/",
-        "https://dl.fedoraproject.org/pub/fedora/linux/updates/43/Everything/x86_64/repodata/"
-      ]
-    },
-    {
-      "matchDatasources": [
-        "rpm"
-      ],
-      "matchFileNames": [
         "fedora-44.dockerfile"
       ],
       "registryUrls": [
