@@ -1,7 +1,7 @@
 FROM docker.io/opensuse/tumbleweed:latest
 
 # renovate: datasource=rpm depName=gnome-shell
-ARG GNOME_SHELL_VERSION=51.1-2.1
+ARG GNOME_SHELL_VERSION=51.2-1.1
 
 # renovate: datasource=rpm depName=mutter
 ARG MUTTER_VERSION=51.2-1.1
