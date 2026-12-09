@@ -1,7 +1,7 @@
 FROM docker.io/opensuse/leap:16.1
 
 # renovate: datasource=rpm depName=gnome-shell
-ARG GNOME_SHELL_VERSION=48.8-160100.2.1
+ARG GNOME_SHELL_VERSION=48.8-160100.3.1
 
 # renovate: datasource=rpm depName=mutter
 ARG MUTTER_VERSION=48.8-160100.2.1
