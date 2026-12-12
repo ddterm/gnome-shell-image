@@ -22,6 +22,7 @@ packages=(
     lcov
     npm
     git
+    curl
 )
 
 pacman -Syu --noconfirm "${packages[@]}"

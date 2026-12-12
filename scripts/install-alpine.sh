@@ -32,6 +32,7 @@ packages="
     lcov
     npm
     git
+    curl
 "
 
 apk add $packages

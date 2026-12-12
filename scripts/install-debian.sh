@@ -26,6 +26,7 @@ packages=(
     npm
     colorized-logs
     git
+    curl
 )
 
 if [ "$ID" == ubuntu ]

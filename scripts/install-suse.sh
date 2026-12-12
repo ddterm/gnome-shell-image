@@ -28,6 +28,7 @@ packages=(
     lcov
     npm
     git
+    curl
 )
 
 zypper --non-interactive install --no-recommends -f "${packages[@]}"
