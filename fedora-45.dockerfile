@@ -4,7 +4,7 @@ FROM quay.io/fedora/fedora:45
 ARG GNOME_SHELL_VERSION=51.1-1.fc45
 
 # renovate: datasource=rpm depName=mutter packageName=mutter
-ARG MUTTER_VERSION=51.1-1.fc45
+ARG MUTTER_VERSION=51.2-1.fc45
 
 # renovate: datasource=rpm depName=gjs packageName=gjs
 ARG GJS_VERSION=1.90.2-1.fc45
