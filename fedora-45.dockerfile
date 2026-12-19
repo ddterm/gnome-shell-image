@@ -10,7 +10,7 @@ ARG MUTTER_VERSION=51.2-1.fc45
 ARG GJS_VERSION=1.90.2-1.fc45
 
 # renovate: datasource=rpm depName=vte packageName=vte291
-ARG VTE_VERSION=0.84.1-1.fc45
+ARG VTE_VERSION=0.84.3-1.fc45
 
 RUN --mount=type=bind,source=scripts/install-fedora.sh,target=/usr/local/bin/install-fedora.sh env \
     "GNOME_SHELL_VERSION=$GNOME_SHELL_VERSION" \
