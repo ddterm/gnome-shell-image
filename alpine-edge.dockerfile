@@ -4,7 +4,7 @@ FROM docker.io/library/alpine:edge
 ARG GNOME_SHELL_VERSION=51.2-r0
 
 # renovate: datasource=apk depName=mutter
-ARG MUTTER_VERSION=51.2-r0
+ARG MUTTER_VERSION=51.2-r1
 
 # renovate: datasource=apk depName=gjs
 ARG GJS_VERSION=1.90.2-r0
