@@ -10,7 +10,7 @@ ARG MUTTER_VERSION=51.0-3
 ARG GJS_VERSION=1.90.1-1
 
 # renovate: datasource=custom.repology depName=vte packageName=vte[repo='debian_14'][srcname='vte2.91']
-ARG VTE_VERSION=0.84.1-1+b1
+ARG VTE_VERSION=0.84.3-2
 
 RUN --mount=type=bind,source=scripts/install-debian.sh,target=/usr/local/bin/install-debian.sh \
     env \
