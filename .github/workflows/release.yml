@@ -49,7 +49,7 @@ jobs:
           echo "latest=$LATEST" | tee "$GITHUB_OUTPUT"
 
       - id: should-release
-        uses: amezin/detect-changes-action@d2c0e5d9b8735001cc0be1376be85061e2f02d35 # v2.2.6
+        uses: amezin/detect-changes-action@baa27fbf241e8819b6fb9c0819f06c12fe896134 # v2.2.7
         with:
           files: |
             # Don't autorelease on CI changes. If necessary, a release can be created manually
