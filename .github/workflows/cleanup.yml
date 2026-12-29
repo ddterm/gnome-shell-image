@@ -82,7 +82,7 @@ jobs:
             cache: true
 
     steps:
-      - uses: amezin/container-registry-prune-action@697e80a6418e54049b53a164a8956eda547294ac # v0.4.6
+      - uses: amezin/container-registry-prune-action@9b7b258253fd165b827d72cfa3e6cf3dd280488e # v0.4.7
         if: fromJSON(matrix.cache)
         with:
           name: ${{ github.event.repository.name }}/cache/${{ matrix.image }}
@@ -94,7 +94,7 @@ jobs:
           untagged-retention-duration: 1d
           dry-run: ${{ inputs.dry-run }}
 
-      - uses: amezin/container-registry-prune-action@697e80a6418e54049b53a164a8956eda547294ac # v0.4.6
+      - uses: amezin/container-registry-prune-action@9b7b258253fd165b827d72cfa3e6cf3dd280488e # v0.4.7
         with:
           name: ${{ github.event.repository.name }}/${{ matrix.image }}
           tag-patterns: |
